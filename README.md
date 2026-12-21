@@ -58,9 +58,6 @@ Mein aktueller Lebenslauf: [PDF](lebenslauf-deutsch/Lebenslauf_Antonio_Lazzari_D
 
 Alle Details im Ordner [`projekte/`](projekte/)
 
-## Vorbereitung Vorstellungsgespräch
-
-Meine strukturierte Vorbereitung auf Bewerbungsgespräche: [`vorstellungsgespraech/`](vorstellungsgespraech/)
 
 ## Kontakt
 
@@ -83,9 +80,4 @@ Meine strukturierte Vorbereitung auf Bewerbungsgespräche: [`vorstellungsgesprae
 │   ├── Umsatzprognose-mit-Python/              ← Umsatzprognose Levi Strauss (Python-Notebook)
 │   ├── dcf-heidelberg-materials/               ← DCF-Unternehmensbewertung (Excel-Modell)
 │   └── PowerBI-Dashboard-Heidelberg-Materials/ ← Power-BI-Dashboard Heidelberg Materials
-└── vorstellungsgespraech/
-    ├── README.md                ← Ablauf & Checkliste
-    ├── selbstpraesentation.md   ← "Erzählen Sie etwas über sich"
-    ├── haeufige-fragen.md       ← Fragen + Antworten (STAR-Methode)
-    └── fragen-an-arbeitgeber.md ← eigene Rückfragen
 ```
