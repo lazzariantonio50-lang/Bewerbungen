@@ -61,10 +61,8 @@ Alle Details im Ordner [`projekte/`](projekte/)
 
 ## Kontakt
 
-- **E-Mail:** [lazzariantonio50@gmail.com](mailto:lazzariantonio50@gmail.com)
 - **LinkedIn:** [linkedin.com/in/al2002](https://www.linkedin.com/in/al2002)
 - **GitHub:** [github.com/lazzariantonio50-lang](https://github.com/lazzariantonio50-lang)
-- **Telephone** +49 15511916677
 - 🇬🇧 English version: [Portfolio](https://github.com/Antonio-Lazzari-Portfolio/Portfolio)
 ---
 
